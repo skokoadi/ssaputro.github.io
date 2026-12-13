@@ -4,3 +4,89 @@
 @media(max-width:991px){.hero-section{padding-top:135px}.hero-visual-wrap{max-width:540px;margin:0 auto}.hero-bottom-note{margin-top:48px}.section-padding{padding:80px 0}.project-feature{grid-template-columns:1fr}.project-visual{min-height:310px}.navbar-collapse{padding-top:12px}.nav-link{padding:.55rem 0!important}.btn-nav{display:inline-block;margin-top:8px}}
 @media(max-width:575px){.hero-section{padding:120px 0 25px}.hero-section h1{font-size:2.55rem}.hero-subtitle{font-size:.94rem}.hero-visual-wrap{padding:10px 4px 22px}.hero-visual-card{padding:19px}.visual-heading{font-size:1.7rem}.hero-bottom-note{font-size:.53rem;gap:15px}.section-padding{padding:70px 0}.profile-frame{max-width:310px}.project-feature-content{padding:25px 20px}.project-detail-grid{grid-template-columns:1fr;gap:12px}.project-visual{min-height:280px;padding:20px}.forecast-bars{height:130px}.contact-panel{padding:28px 21px}.contact-links{gap:15px;flex-direction:column}.site-footer{flex-direction:column}.experience-meta{font-size:.58rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+/* =================================
+   DARK / LIGHT MODE THEME
+================================= */
+
+/* Smooth theme transition */
+body,
+.navbar,
+.card,
+section,
+footer {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--theme-border, #dbe3ef);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  background: transparent;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: rgba(100, 116, 139, 0.12);
+}
+
+/* Light mode */
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+/* Dark mode */
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+html[data-theme="dark"] .site-nav {
+  background-color: #111827;
+  border-bottom: 1px solid #334155;
+}
+
+html[data-theme="dark"] .site-nav .navbar-brand,
+html[data-theme="dark"] .site-nav .nav-link {
+  color: #e2e8f0;
+}
+
+html[data-theme="dark"] .site-nav .navbar-toggler {
+  border-color: #64748b;
+}
+
+html[data-theme="dark"] .theme-toggle {
+  color: #facc15;
+  border-color: #64748b;
+}
+
+/* Dark mode cards and content */
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .project-card {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] p,
+html[data-theme="dark"] li {
+  color: inherit;
+}
+
+html[data-theme="dark"] a:not(.btn) {
+  color: #93c5fd;
+}
