@@ -90,3 +90,61 @@ html[data-theme="dark"] li {
 html[data-theme="dark"] a:not(.btn) {
   color: #93c5fd;
 }
+
+/* =================================
+   DARK MODE - TEXT READABILITY FIX
+================================= */
+
+html[data-theme="dark"] body {
+  color: #e2e8f0;
+}
+
+/* Headings */
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] h5,
+html[data-theme="dark"] h6 {
+  color: #f8fafc !important;
+}
+
+/* Paragraphs and general text */
+html[data-theme="dark"] p,
+html[data-theme="dark"] li,
+html[data-theme="dark"] label,
+html[data-theme="dark"] small {
+  color: #cbd5e1;
+}
+
+/* Bootstrap text utility classes */
+html[data-theme="dark"] .text-dark,
+html[data-theme="dark"] .text-body,
+html[data-theme="dark"] .text-secondary {
+  color: #cbd5e1 !important;
+}
+
+html[data-theme="dark"] .text-muted {
+  color: #94a3b8 !important;
+}
+
+/* Card content */
+html[data-theme="dark"] .card-title,
+html[data-theme="dark"] .card-text,
+html[data-theme="dark"] .card-body {
+  color: #e2e8f0;
+}
+
+/* Form fields */
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-color: #475569;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #94a3b8;
+}
