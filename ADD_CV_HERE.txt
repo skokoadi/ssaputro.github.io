@@ -1,0 +1,1 @@
+Add your CV PDF in this folder and name it resume.pdf. The website expects assets/documents/resume.pdf.
